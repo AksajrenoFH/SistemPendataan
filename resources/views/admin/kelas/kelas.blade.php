@@ -82,7 +82,7 @@
                 </table>
             </div>
             
-            <div class="mt-4 sm:mt-8 flex justify-center sm:justify-end">
+            <div class="py-4 sm:py-8 flex justify-center sm:justify-end">
                 @if($kelas->count())
                     {{ $kelas->links() }}
                 @endif

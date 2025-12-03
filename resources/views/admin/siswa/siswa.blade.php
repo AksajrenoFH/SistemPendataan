@@ -169,7 +169,7 @@
                 </div>
 
                 {{-- Pagination --}}
-                <div class="mt-4 flex justify-end">
+                <div class="py-4 flex justify-end">
                     @if($siswa->count())
                         {{ $siswa->links() }}
                     @endif
